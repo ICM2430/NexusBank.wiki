@@ -2,7 +2,7 @@
 
 ## TeamHunters
 
-**Diego Coronado Doria**
+### Diego Coronado Doria
 
 ![IMG_4080 Chico](https://github.com/ICM2410/FotoConect/assets/124116182/fec485a7-7e1c-4c0f-8db6-109c1c0abd85)
 
@@ -10,7 +10,7 @@ Tengo 22 años de edad, hago doble carrera, estudio ingeniería de sistemas y ad
 
 ***
 
-**Daniel Vidal**
+### Daniel Vidal
 
 <img src="https://github.com/ICM2430/NexusBank/blob/main/Fotos%20de%20los%20TeamHunters/Daniel%20Vidal.jpg" alt="Daniel Vidal" width="250px">
 
@@ -18,7 +18,7 @@ Ingeniero de Sistemas, con gustos en el desarrollo de videojuegos y tecnologías
 
 ***
 
-**Miguel Angel Barón**
+### Miguel Angel Barón
 
 
 <img src="https://github.com/ICM2430/NexusBank/blob/main/Fotos%20de%20los%20TeamHunters/Miguel%20Barón.jpg" alt="Miguel Barón" width="250px">
@@ -27,7 +27,7 @@ Estudiante de Ingeniería de Sistemas, apasionado por el diseño y la programaci
 
 ***
 
-**Jonathan Jurado**
+### Jonathan Jurado
 
 (imagen)
 
@@ -36,7 +36,7 @@ Estudiante de Ingeniería de Sistemas, apasionado por el diseño y la programaci
 
 ***
 
-**Santiago Barajas**
+### Santiago Barajas
 
 
 <img src="https://github.com/ICM2430/NexusBank/blob/main/Fotos%20de%20los%20TeamHunters/IMG_3943.HEIC" alt="Santiago Barajas" width="250px">  
