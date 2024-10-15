@@ -29,9 +29,9 @@ Estudiante de Ingeniería de Sistemas, apasionado por el diseño y la programaci
 
 ### Jonathan Jurado
 
-(imagen)
 
-(mini biografia)
+
+Estudiante de 6vo semestre de Ingenieria de Sistemas, con gustos en programacion web, y bases de datos y conocimientos de lenguajes como c++ y Java
 
 
 ***
@@ -39,7 +39,7 @@ Estudiante de Ingeniería de Sistemas, apasionado por el diseño y la programaci
 ### Santiago Barajas
 
 
-<img src="https://github.com/ICM2430/NexusBank/blob/main/Fotos%20de%20los%20TeamHunters/Barajas.jpg" alt="Santiago Barajas" width="250px">  
+<img src="https://github.com/ICM2430/NexusBank/blob/main/Fotos%20de%20los%20TeamHunters/Barajas.jpg" alt="Jonathan Jurado" width="250px">  
 
 
 Estudiante de 8vo semestre de Ingenieria de Sistemas de la Pontificia Universidad Javeriana, con enfasis en creacion de empresas y negocios en internet. Interesado en el desarrollo web y de aplicaciones.
