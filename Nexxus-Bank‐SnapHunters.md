@@ -1,0 +1,1 @@
+Es un juego en el que los participantes deben localizar a otros jugadores y tomarles una fotografía. El objetivo es ser el primero en encontrar a otro jugador, capturar su imagen y que la foto sea verificada.
