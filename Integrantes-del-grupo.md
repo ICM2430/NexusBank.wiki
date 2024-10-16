@@ -21,7 +21,7 @@ Ingeniero de Sistemas, con gustos en el desarrollo de videojuegos y tecnologías
 ### Miguel Angel Barón
 
 
-<img src="https://github.com/ICM2430/NexusBank/blob/main/Fotos%20de%20los%20TeamHunters/Miguel%20Barón.jpg" alt="Miguel Barón" width="250px">
+<img src="https://instagram.fbog3-2.fna.fbcdn.net/v/t51.2885-19/428713451_765535072121727_5793516413744132348_n.jpg?_nc_ht=instagram.fbog3-2.fna.fbcdn.net&_nc_cat=103&_nc_ohc=1pNg-vOYZusQ7kNvgEV-nEP&_nc_gid=d32f7cf7d198414b808228be028d4751&edm=AP4sbd4BAAAA&ccb=7-5&oh=00_AYDe3WS9Iw1g1EMrwkDwyfQiT1ed_1MH5IGFmvEVoCZLyA&oe=6714ECCF&_nc_sid=7a9f4b" alt="Miguel Barón" width="250px">
 
 Estudiante de Ingeniería de Sistemas, apasionado por el diseño y la programación web, con un fuerte interés en aprender nuevas tecnologías y en el desarrollo de software.
 
